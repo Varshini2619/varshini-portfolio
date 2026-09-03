@@ -49,32 +49,32 @@ export default function App() {
             if (viewMode === 'guided' && id !== lastSpokenSection && isSoundEnabled) {
               lastSpokenSection = id;
               const dialogues: Record<string, string> = {
-                hero: "Hi there! I'm Varshini Babu! Welcome to my interactive portfolio journey. Let's explore together!",
-                about: "I love turning ideas into real-world solutions. Here's a glimpse into my background, education, and values!",
-                halopath: "My flagship project! AI plus AR obstacle detection to empower visually impaired individuals with real-time audio guidance.",
-                fullstack: "Building scalable web portals with Node.js, Express, React, and MongoDB databases.",
-                uiux: "Design isn't just how it looks, it's how it works! Explore my mobile app case studies.",
-                'sweet-delight': "A little something sweet! Not every project needs to feel serious. Good design can be useful, beautiful, and fun!",
-                skills: "So... what do I actually use to build all of this? Let me unpack my developer and design toolkit for you!",
-                logos: "Technology is one part of what I create... But sometimes, I start with a blank page and sketch a visual identity!",
-                achievements: "A snapshot of hackathon awards, academic certifications, and milestones along my career path.",
-                contact: "Thank you for being here! I'm always open to discussing new opportunities or having a friendly chat."
+                hero: "Hi there! I'm Varshini Babu! Welcome to my little corner of the internet. I'm so happy you're here! Let's explore together!",
+                about: "I'd love to share a little about myself - my background, what I've learned, and the values that guide me. Let me tell you my story!",
+                halopath: "This project is so close to my heart! I created an AR navigation assistant to help visually impaired people navigate more safely. It means the world to me.",
+                fullstack: "I love building beautiful web applications! Using Node.js, React, and MongoDB to create experiences that feel warm and welcoming.",
+                uiux: "Design should feel like a warm hug! Here are some of my favorite mobile app designs, crafted with love and care.",
+                'sweet-delight': "A little something sweet! I believe good design can be both useful and delightful. Let me show you something fun!",
+                skills: "Would you like to see what I use to create all these lovely things? Let me open my toolkit and show you my favorite tools!",
+                logos: "Sometimes I start with a blank page and sketch beautiful brand identities! Let me show you the lovely logos I've created.",
+                achievements: "Here are some sweet moments from my journey - hackathon wins, certifications, and little milestones that make me smile.",
+                contact: "Thank you so much for being here with me! I'd absolutely love to chat about opportunities or just have a friendly conversation."
               };
               
               if (dialogues[id] && 'speechSynthesis' in window) {
                 window.speechSynthesis.cancel();
                 const utterance = new SpeechSynthesisUtterance(dialogues[id]);
-                utterance.rate = 1.0;
-                utterance.pitch = 1.1;
-                
+                utterance.rate = 0.95;
+                utterance.pitch = 1.05;
+
                 const voices = window.speechSynthesis.getVoices();
                 const preferredVoice = voices.find(
-                  (v) => v.lang.startsWith('en') && (v.name.includes('Female') || v.name.includes('Google') || v.name.includes('Samantha') || v.name.includes('Zira') || v.name.includes('Natural'))
+                  (v) => v.lang.startsWith('en') && (v.name.includes('Samantha') || v.name.includes('Female') || v.name.includes('Google') || v.name.includes('Zira') || v.name.includes('Natural'))
                 );
                 if (preferredVoice) {
                   utterance.voice = preferredVoice;
                 }
-                
+
                 window.speechSynthesis.speak(utterance);
               }
             }

@@ -50,17 +50,17 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
     const newErrors: { name?: string; email?: string; message?: string } = {};
 
     if (!formData.name.trim()) {
-      newErrors.name = "Please let me know your name so I know who I'm talking to!";
+      newErrors.name = "I'd love to know your name so I can address you properly! 💕";
     }
 
     if (!formData.email.trim()) {
-      newErrors.email = "Looks like your email needs another look!";
+      newErrors.email = "Could you share your email with me? I'd love to hear from you!";
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
-      newErrors.email = "Looks like your email format needs a quick fix!";
+      newErrors.email = "Hmm, that email looks a little off. Could you double-check it for me? 💖";
     }
 
     if (!formData.message.trim() || formData.message.trim().length < 5) {
-      newErrors.message = "Please tell me a little more in your message (at least 5 characters)!";
+      newErrors.message = "I'd love to hear more from you! Could you write a little bit more in your message? ✨";
     }
 
     setErrors(newErrors);

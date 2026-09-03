@@ -36,11 +36,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   const [commandInput, setCommandInput] = useState('');
 
   const storyDialogues = [
-    { text: "Hi! 👋 I'm Varshini Babu.", title: "Welcome Friend" },
-    { text: "I'm a Software Developer and UI/UX Designer driven by curiosity.", title: "My Passion" },
-    { text: "I love turning complex ideas into intuitive, meaningful digital experiences.", title: "My Philosophy" },
-    { text: "These are some of the technologies and tools I enjoy building with daily.", title: "Tech Ecosystem" },
-    { text: "Come with me... I'd love to show you my journey through code and design!", title: "Begin Journey" },
+    { text: "Hi there! � I'm Varshini Babu.", title: "Welcome Friend" },
+    { text: "I'm a Software Developer and UI/UX Designer who loves creating beautiful things.", title: "My Passion" },
+    { text: "I love turning ideas into warm, meaningful digital experiences that make people smile.", title: "My Philosophy" },
+    { text: "These are the lovely tools I enjoy working with every day to create magic!", title: "Tech Ecosystem" },
+    { text: "Come with me... I'd be so happy to show you my journey through code and design! ✨", title: "Begin Journey" },
   ];
 
   useEffect(() => {
@@ -61,8 +61,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     }
     window.speechSynthesis.cancel();
     const ut = new SpeechSynthesisUtterance(textToSpeak);
-    ut.rate = 1.0;
-    ut.pitch = 1.1;
+    ut.rate = 0.95;
+    ut.pitch = 1.05;
     ut.onstart = () => setIsSpeaking(true);
     ut.onend = () => setIsSpeaking(false);
     ut.onerror = () => setIsSpeaking(false);

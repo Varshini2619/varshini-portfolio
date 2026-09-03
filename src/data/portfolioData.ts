@@ -53,15 +53,15 @@ export const MASCOT_BIBLE = {
   role: "Software Developer • Storyteller • Portfolio Guide",
   outfit: "Cream white kurta, deep purple dupatta, dark blue leggings, white sneakers, smartwatch",
   characterDialogues: {
-    hero: "Hi! I'm Varshini Babu. Welcome to my interactive portfolio! I'm excited to guide you through my engineering journey.",
-    about: "Before we dive into my projects, let me tell you a little about myself and what drives my passion for software.",
-    skills: "These are the technologies I enjoy working with daily, spanning Full-Stack Web, Android, and AI/AR frameworks.",
-    halopath: "This flagship project challenged me to combine Android development with on-device computer vision to create a real-world accessibility solution for visually impaired navigation.",
-    fullstack: "Each web application I build focuses on scalability, elegant UI/UX design, and clean full-stack architecture.",
-    uiux: "Design systems and user flow prototypes created in Figma with accessibility and aesthetics in mind.",
-    logos: "Brand identities and vector logo marks created for startup clients and software concepts.",
-    achievements: "A snapshot of hackathon awards, academic certifications, and milestones along my career path.",
-    contact: "Thank you for taking this journey with me! I'm always open to new opportunities, collaborations, or a friendly tech chat."
+    hero: "Hi there! I'm Varshini Babu! Welcome to my little corner of the internet. I'm so happy you're here and excited to share my journey with you! 💕",
+    about: "Before we dive into my projects, I'd love to tell you a little about myself and what makes my heart sing when it comes to creating beautiful things with code.",
+    skills: "These are the lovely tools I enjoy working with every day - from Full-Stack Web to Android and AI/AR. Let me show you what I love to create!",
+    halopath: "This project is so special to me! I combined Android with computer vision to help people who can't see navigate their world more safely. It means a lot to me. 🌸",
+    fullstack: "Every web app I build is crafted with love - focusing on making it beautiful, easy to use, and built on solid foundations.",
+    uiux: "I believe design should feel warm and welcoming. Here are some of my favorite mobile app designs, created with care and accessibility in mind.",
+    logos: "Sometimes I start with a blank page and sketch beautiful brand identities! These are some of the lovely logos I've created for wonderful clients.",
+    achievements: "Here are some sweet moments from my journey - hackathon wins, certifications, and little milestones that make me smile.",
+    contact: "Thank you so much for being here with me! I'd absolutely love to chat about opportunities, collaborations, or just have a friendly conversation. 💖"
   }
 };
 
@@ -70,7 +70,7 @@ export const PERSONAL_INFO = {
   role: "Developer • Designer • Problem Solver",
   college: "Kingston Engineering College",
   degree: "B.Tech Information Technology",
-  tagline: "I build meaningful digital experiences that solve real-world problems and make people's lives easier.",
+  tagline: "I love creating beautiful digital experiences that make people's lives a little brighter and easier. 💕",
   email: "varshinibabu458@gmail.com",
   phone: "+91 98765 43210",
   location: "Vellore, India",
@@ -78,7 +78,7 @@ export const PERSONAL_INFO = {
   linkedin: "https://linkedin.com",
   twitter: "https://x.com",
   resumeUrl: "#resume",
-  coreMessage: "I build meaningful digital experiences by combining software engineering with thoughtful design.",
+  coreMessage: "I create meaningful digital experiences by combining software engineering with thoughtful, warm design.",
 };
 
 export const STORY_CHAPTERS: StoryChapter[] = [
@@ -88,7 +88,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Welcome to My World",
     shortTitle: "Who Am I?",
     avatarPose: "waving",
-    speechBubble: "Hi there! I'm Varshini Babu! Welcome to my interactive portfolio journey. Let's explore together! ✨",
+    speechBubble: "Hi there! I'm Varshini Babu! Welcome to my little corner of the internet. I'm so happy you're here! Let's explore together! ✨",
     hintText: "Click 'Begin Journey' or scroll down to advance through chapters.",
   },
   {
@@ -97,7 +97,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "The Person Behind The Code",
     shortTitle: "About Me",
     avatarPose: "laptop",
-    speechBubble: "I love turning ideas into real-world solutions. Here's a glimpse into my background, education, and values!",
+    speechBubble: "I'd love to share a little about myself - my background, what I've learned, and the values that guide me. Let me tell you my story! 💕",
     hintText: "Learn about my academic focus and problem-solving mindset.",
   },
   {
@@ -106,7 +106,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Flagship Innovation: HaloPath AR",
     shortTitle: "HaloPath AR",
     avatarPose: "pointing",
-    speechBubble: "My flagship project! AI + AR obstacle detection to empower visually impaired individuals with real-time audio guidance.",
+    speechBubble: "This project is so close to my heart! I created an AR navigation assistant to help visually impaired people navigate more safely. It means the world to me. 🌸",
     hintText: "Interact with the live camera & voice guidance mockup simulator!",
   },
   {
@@ -115,7 +115,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Full-Stack Web Engineering",
     shortTitle: "Full Stack",
     avatarPose: "coffee",
-    speechBubble: "Building scalable web portals with Node.js, Express, React, and MongoDB databases.",
+    speechBubble: "I love building beautiful web applications! Using Node.js, React, and MongoDB to create experiences that feel warm and welcoming.",
     hintText: "Explore full-stack architecture and interactive live demos.",
   },
   {
@@ -124,7 +124,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Thoughtful UI/UX & Mobile Design",
     shortTitle: "UI/UX Designs",
     avatarPose: "coffee",
-    speechBubble: "Design isn't just how it looks, it's how it works! Explore my mobile app case studies.",
+    speechBubble: "Design should feel like a warm hug! Here are some of my favorite mobile app designs, crafted with love and care. 💖",
     hintText: "Toggle between wireframe and interactive screen flows.",
   },
   {
@@ -133,7 +133,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Sweet Delight Bakery Experience",
     shortTitle: "Sweet Delight",
     avatarPose: "pointing",
-    speechBubble: "A little something sweet! Not every project needs to feel serious. Good design can be useful, beautiful, and fun!",
+    speechBubble: "A little something sweet! I believe good design can be both useful and delightful. Let me show you something fun! 🍰",
     hintText: "Build a custom 3-layer cake or try out the interactive order status tracker!",
   },
   {
@@ -142,7 +142,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "What I Use to Bring Ideas to Life",
     shortTitle: "My Toolkit",
     avatarPose: "pointing",
-    speechBubble: "So... what do I actually use to build all of this? Let me unpack my developer & design toolkit for you!",
+    speechBubble: "Would you like to see what I use to create all these lovely things? Let me open my toolkit and show you my favorite tools! 💕",
     hintText: "Open the interactive toolbox, filter categories, or trace skills to real projects.",
   },
   {
@@ -151,7 +151,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Where Ideas Get Their Identity",
     shortTitle: "Brand & Visual Design",
     avatarPose: "pointing",
-    speechBubble: "Technology is one part of what I create... But sometimes, I start with a blank page and sketch a visual identity!",
+    speechBubble: "Sometimes I start with a blank page and sketch beautiful brand identities! Let me show you the lovely logos I've created. 🎨",
     hintText: "Enter the creative design studio, explore logo transformations, typography, color swatches, and case studies.",
   },
   {
@@ -160,7 +160,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Let's Build Something Amazing Together",
     shortTitle: "Let's Connect",
     avatarPose: "contact",
-    speechBubble: "Thank you for being here! I'm always open to discussing new opportunities or having a friendly chat. ❤️",
+    speechBubble: "Thank you so much for being here with me! I'd absolutely love to chat about opportunities or just have a friendly conversation. 💖",
     hintText: "Send me a direct message or download my resume!",
   },
 ];
